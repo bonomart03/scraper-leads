@@ -1,0 +1,18 @@
+# Secretos
+.env
+
+# Datos de terceros: teléfonos y direcciones de comercios reales.
+# El repositorio publica la herramienta, no las bases que produjo.
+*.db
+*.csv
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Depuración
+debug_screenshot.png
+debug_panel.html
+
+.claude/
